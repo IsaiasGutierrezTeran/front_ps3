@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import { getTenantFromHostname } from '../config/tenants';
 
-const API_BASE_URL = 'http://sp3.hstudio.icu/api/tenants/public';
+const API_BASE_URL = 'https://backend-sp3-5xin.onrender.com/api/tenants/public';
 
 export default function LandingPage() {
   const navigate = useNavigate();

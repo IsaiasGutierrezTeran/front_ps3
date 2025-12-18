@@ -116,9 +116,9 @@ export const getApiBaseURL = () => {
 
     // Production: always point to the centralized API host.
     // This avoids the frontend attempting to call the app subdomain (which serves the frontend)
-    // and ensures all requests go to the backend gateway `sp3.hstudio.icu`.
+    // and ensures all requests go to the backend gateway.
     if (!isLocalDevelopment) {
-        return 'http://sp3.hstudio.icu/api';
+        return 'https://backend-sp3-5xin.onrender.com/api';
     }
 
     // Local development: keep tenant-aware local routing so developers can run multiple tenant backends.
@@ -132,7 +132,7 @@ export const getApiBaseURL = () => {
     }
 
     // Fallback (shouldn't reach here)
-    return 'http://sp3.hstudio.icu/api';
+    return 'https://backend-sp3-5xin.onrender.com/api';
 };
 
 // Función para verificar si estamos en modo admin global

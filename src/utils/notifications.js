@@ -1,6 +1,6 @@
 // src/utils/notifications.js
 
-const API_BASE = 'https://api.psicoadmin.xyz/api';
+const API_BASE = 'https://backend-sp3-5xin.onrender.com/api';
 
 /**
  * Convertir base64 URL-safe a Uint8Array

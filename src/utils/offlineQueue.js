@@ -68,7 +68,7 @@ export const offlineApiCall = async (endpoint, method = 'GET', body = null, acti
  */
 export const saveMoodJournalOffline = async (moodData) => {
   return offlineApiCall(
-    'https://api.psicoadmin.xyz/api/mood-journal/',
+    'https://backend-sp3-5xin.onrender.com/api/mood-journal/',
     'POST',
     moodData,
     'save_mood_journal'
@@ -80,7 +80,7 @@ export const saveMoodJournalOffline = async (moodData) => {
  */
 export const sendMessageOffline = async (messageData) => {
   return offlineApiCall(
-    'https://api.psicoadmin.xyz/api/messages/',
+    'https://backend-sp3-5xin.onrender.com/api/messages/',
     'POST',
     messageData,
     'send_message'
@@ -92,7 +92,7 @@ export const sendMessageOffline = async (messageData) => {
  */
 export const updateProfileOffline = async (profileData) => {
   return offlineApiCall(
-    'https://api.psicoadmin.xyz/api/profile/',
+    'https://backend-sp3-5xin.onrender.com/api/profile/',
     'PATCH',
     profileData,
     'update_profile'
